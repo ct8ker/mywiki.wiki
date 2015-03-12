@@ -20,3 +20,8 @@ OSSなので無料。Java製。自前でサーバーが必要。
 
 - .com  
 780円/年
+
+## Github
+
+- Organization plan  
+$25/月
